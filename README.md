@@ -29,8 +29,8 @@
 3. Open `Project_PPT.pptx` to view the summarized insights and recommendations.
 
 ```bash
-git clone https://github.com/nayan9572/walmart-retail-insights.git
-cd walmart-retail-insights
+git clone https://github.com/nayan9572/Walmart-Retail-Insights.git
+cd Walmart-Retail-Insights
 ```
 
 ## Notes
